@@ -3,6 +3,7 @@
     align-items: center;
     color: #fff;
     font-size: .8rem;
+    align-content: space-between;
    
 }
 
@@ -37,7 +38,7 @@
 }
 
 .tw-followCard-button.is-following{
-    border: 1px solid red;
+    background-color: lightskyblue;
    
 }
 .tw-followCard-button:hover {
@@ -46,4 +47,5 @@
 
 .tw-followCard-button.is-following:hover{
     background-color: red;
+    color: #fff;
 }
