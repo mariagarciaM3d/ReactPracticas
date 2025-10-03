@@ -1,4 +1,4 @@
-export function TwitterFollowCard ({ formattedUserName, username, name, isFollowing}) {
+export function TwitterFollowCard ({username, name, isFollowing}) {
    
 
     return (
@@ -7,7 +7,7 @@ export function TwitterFollowCard ({ formattedUserName, username, name, isFollow
                 <div className="tw-followCard-circle"></div>
                 <div className="tw-followCard-info">
                     <strong>{name}</strong>
-                    <span className="tw-followCard-infoUsername">{formattedUserName}</span> 
+                    <span className="tw-followCard-infoUsername">@{username}</span>
                 </div>
             </header>
             <aside>
