@@ -1,4 +1,4 @@
-export function TwitterFollowCard ({username, name, isFollowing}) {
+export function TwitterFollowCard ({children, username='unknow', isFollowing}) {
    
 
     return (
@@ -6,7 +6,7 @@ export function TwitterFollowCard ({username, name, isFollowing}) {
             <header className="tw-followCard-header">
                 <div className="tw-followCard-circle"></div>
                 <div className="tw-followCard-info">
-                    <strong>{name}</strong>
+                    {children}
                     <span className="tw-followCard-infoUsername">@{username}</span>
                 </div>
             </header>
@@ -17,3 +17,4 @@ export function TwitterFollowCard ({username, name, isFollowing}) {
     )
 }
 //La base de la reutilización son las propiedades entre llaves para que se evalue
+//valor por defecto  username='unknow

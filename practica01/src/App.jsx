@@ -11,20 +11,26 @@ export function App (){
         <TwitterFollowCard 
         formatUsername={formatUsername} 
         isFollowing 
-        username= "marie" 
-        name= "María García"/>
+        username= "marie" >
+            María García
+        </TwitterFollowCard>
+        
+        
 
         <TwitterFollowCard 
         formatUsername={formatUsername} 
-        isFollowing={false} 
-        username= "anime" 
-        name= "X Pérez"/>
+        isFollowing={false}> 
+            X Pérez
+        </TwitterFollowCard>
+        
 
         <TwitterFollowCard 
-        formatUsername={formatUsername} 
+        formatUsername={formatUsername}   
         isFollowing 
-        username= "letras" 
-        name= "Paco Ruiz"/>
+        username= "letras" >
+            Paco Ruiz
+        </TwitterFollowCard>
+        
       </section>
     )
 }
